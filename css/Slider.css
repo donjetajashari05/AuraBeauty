@@ -41,8 +41,8 @@ a{
     text-decoration: none;
 }
 .logo{
-    width: 200px;
-    height: 45px;
+    width: 240px;
+    height: 85px;
     justify-content: center;
     padding: 20px;
 
@@ -77,14 +77,13 @@ a{
     transition: 1s;
 }
 
-/* Importing Google fonts - Inter */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@14..32,100..900&display=swap');
+
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "Inter", sans-serif;
+
 }
 
 body {
@@ -123,24 +122,27 @@ body {
 }
 
 .card-list .card-link .badge {
-    color: #f3b1f0;
+    color: white;
     padding: 8px 16px;
     font-size: 0.95rem;
     font-weight: 500;
     margin: 16px 0 18px;
-    background: #eef0f9;
+    background: rgb(188, 156, 161);
     width: fit-content;
     border-radius: 50px;
+    transition: .3s;
 }
 
 
 .badge:hover {
     background-color: rgb(241, 160, 203); /* Optional: Add hover effect */
     transition: 0.3s ease-in-out;
+
 }
 .card-list .card-link .badge:hover {
     background-color: rgb(222, 217, 220); /* Changes background on hover */
     transition: 0.3s ease-in-out;
+    color: black
 }
 .card-list .card-link .card-title {
     font-size:1.19rem;
@@ -181,5 +183,19 @@ body {
         display: none;
     }
 }
+.swiper-button-prev{
+    color: rgb(174, 130, 137);
+    
+}
+.swiper-button-next{
+    color:rgb(157, 108, 115);
+}
+.swiper-pagination-bullet {
+    background-color:rgb(231, 179, 187);
+    opacity: 1; 
+}
 
 
+.swiper-pagination-bullet-active {
+    background-color: rgb(139, 96, 103);
+}
