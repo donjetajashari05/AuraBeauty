@@ -1,0 +1,266 @@
+body, html {
+    margin: 0;  /* Hiq margjinat nga faqja */
+    padding: 0; /* Hiq hapësirën e mundshme përreth */
+    height: 100%; /* Sigurohu që lartësia e faqes të jetë 100% */
+}
+*{
+    margin: 0;
+    padding: 0;
+    color: rgb(60, 60, 60);
+}
+.headeri{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+    height: 60px;
+    background-color: rgb(241, 199, 206);
+    align-items: center;
+    box-shadow: 0 10px 4px rgba(0, 0, 0, 0.049);
+
+}
+.navlog{
+    display: flex;
+    flex-direction: row;
+    gap:32px;
+    padding: 30px;
+    align-items: baseline;
+}
+.navi{
+    display: flex;
+    flex-direction: row;
+    gap:15px;
+    justify-content: left;
+}
+a{
+    text-decoration: none;
+}
+.logo{
+    width: 200px;
+    height: 45px;
+    justify-content: center;
+    padding: 20px;
+
+}
+.logodi{
+    display: flex;
+    justify-content: center;
+}
+.login2{
+    display: flex;
+    flex-direction: row;
+    gap:5px;
+    justify-content: right;
+    border: 1px solid #88707c;
+    padding: 10px;
+    transition: all 1s ease;
+    background-color: rgba(239, 225, 227, 0.69);
+}
+.login2:hover{
+    transform: scale(1.05);
+    transition: 1s ;
+}
+.logologin{
+    width: 20px;
+    height: 20px;
+}
+.navi a:hover{
+        transform: translateY(-5px);
+        transition: 1s;
+}
+.navlog a h3:hover{
+    color: rgb(194, 147, 172);
+    transition: 1s;
+}
+
+/* HOME*/
+
+.home {
+    max-width: 100%; 
+    margin: 0;
+    width: 100%;
+    min-height: 100vh; 
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-image: url(../photos/fotohomeff.png);
+    background-repeat: no-repeat;
+    background-position: center right; 
+    flex-wrap: wrap ;
+}
+.hometext{
+    padding-left: 70px;
+}
+.hometext h1{
+    font-size: 43px;
+}
+.hometext p{
+    font-size:20px;
+    font-weight: 300;
+    margin:8px 0 19px;
+}
+.btn{
+    padding: 10px 40px;
+    background: rgb(241, 199, 206);
+    font-weight: 400;
+    margin-top: 100px;
+}
+.btn:hover{
+    background:rgb(194, 147, 172);
+    transition:0.5s ;
+
+}
+
+/* CARDS*/
+
+.cardss{
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 20px;
+    flex-wrap: wrap;
+
+}
+
+.allcards h1{
+    padding: 20px;
+    margin: 30px 20px;
+}
+
+.card {
+    transition: all 1s ease;
+    width: 300px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.5em;
+    margin: 0;
+    color: #333;
+}
+
+.card-description {
+    font-size: 1em;
+    color: #777;
+    margin: 10px 0 20px;
+}
+
+.card-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1em;
+    color: #fff;
+    background-color:rgb(241, 199, 206);
+    text-decoration: none;
+    border-radius: 5px;
+    
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    transition: 1s;
+}
+.card-button:hover {
+    background-color: rgb(171, 142, 147);
+    
+}
+
+/*BOX PARAGRAF*/
+.boxx{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 70px;
+    flex-wrap: wrap;
+
+}
+.boxelements{
+    flex-wrap: wrap;
+    display: flex;
+    border: 1px solid rgba(0, 0, 0, 0.212);
+    flex-direction: row;
+    width: 75%;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+    height: 75%;
+    background-color: rgba(231, 221, 223, 0.384);
+    border-radius: 20px;
+    transition: all 1s ease;
+}
+
+.boxelements img{
+    width: 220px;
+    border-radius: 100px;
+    padding: 20px;
+}
+.paratext{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap:30px;
+    font-size: large;
+    flex-wrap: wrap;
+
+}
+.paratext h2{
+    color: rgb(241, 199, 206);
+}
+
+.boxelements:hover{
+    transform: scale(1.03);
+    transition: 2s ;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.212);
+
+}
+/*SHADW RANGE*/
+.shaderange h1{
+    gap:20px;
+    margin: 30px 20px;
+    padding:20px;
+}
+.shadefotot{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:30px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.fototvogla{
+    width: 250px;
+    height: 250px;
+}
+.fototmadhe{
+    width: 400px;
+    height: 400px;
+
+}
+
+.rangecon{
+    display: flex;
+    justify-content: center;
+}
+.rangecon img{
+    width: 75%;
+    margin-top: 30px;
+}
+
+
+
