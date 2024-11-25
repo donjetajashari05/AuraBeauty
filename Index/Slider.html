@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <!-- Linking SwiperJS CSS-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link rel="stylesheet" href="../css/Slider.css">
+
+</head>
+<body>
+    <!-- HEADERI-->    
+    <div >
+      <div class="headeri">
+          <div class="logodi">
+              <img class="logo" src="../photos/logo-aura.png" alt="logo">
+          </div>
+          <div class="navlog">
+              <div class="navi">
+                  <a href="HomePage.html"><h3>Home</h3></a>
+                  <a href="#"><h3>About Us</h3></a>
+                  <a href="../Index/Slider.html"><h3>Products</h3></a>
+              </div>
+              <div class="login2">
+                  <img class="logologin" src="../photos/png-transparent-computer-icons-user-login-gender-miscellaneous-desktop-wallpaper-account-thumbnail-removebg-preview.png" alt="log in">
+                  <a href="#"><h3>Log in</h3></a>
+              </div>
+          </div>
+      </div>
+  </div>
+
+    <div class="container swiper">
+        <div class="card-wrapper">
+            <ul class="card-list swiper-wrapper">
+                <li class="card-item swiper-slide">
+                    <a href="#" class="card-link">
+                        <img src="../photos/skin.jpg" alt="Card Image" class="card-image">
+                        <p class="badge skin">View Products</p>
+                    </a>
+                </li>
+                <li class="card-item  swiper-slide">
+                  <a href="#" class="card-link">
+                      <img src="../photos/eyes.jpg" alt="Card Image" class="card-image">
+                      <p class="badge eyes">View Products</p>
+                  </a>
+              </li>
+              <li class="card-item swiper-slide" >
+                <a href="#" class="card-link">
+                    <img src="../photos/lips.jpg" alt="Card Image" class="card-image">
+                    <p class="badge lips">View Products</p>
+                </a>
+            </li>
+            <li class="card-item swiper-slide" >
+              <a href="#" class="card-link">
+                  <img src="../photos/face.jpg" alt="Card Image" class="card-image">
+                  <p class="badge face">View Products</p>
+              </a>
+          </li>
+            </ul>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+        </div>
+    </div>
+    <!-- Linking SwiperJS script -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+ <!-- Linking CustomJS -->
+<script>
+new Swiper('.card-wrapper', {
+    loop: true,
+    scapeBetween:30,
+
+    // Pagination bullets
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+        dynamicBullets: true,
+    },
+
+    // Navigation arrows
+    navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+    },
+
+    //Responsive Breakpoints
+    breakpoints: {
+    0: {
+        slidesPerView: 1,
+    },
+    768: {
+        slidesPerView: 2,
+    },
+    1024: {
+        slidesPerView: 3,
+    },
+},
+
+});
+
+
+</script>
+
+
+</body>
+</html>

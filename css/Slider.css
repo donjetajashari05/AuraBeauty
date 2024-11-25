@@ -1,0 +1,185 @@
+/* HEADERI */
+body, html {
+    margin: 0;  /* Hiq margjinat nga faqja */
+    padding: 0; /* Hiq hapësirën e mundshme përreth */
+    height: 100%; /* Sigurohu që lartësia e faqes të jetë 100% */
+}
+*{
+    margin: 0;
+    padding: 0;
+    color: rgb(60, 60, 60);
+}
+.headeri{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+    height: 60px;
+    background-color: rgb(241, 199, 206);
+    align-items: center;
+    position: fixed; /* Keeps it at the top */
+        top: 0;
+        left: 0;
+        z-index: 1000; /* Ensures it stays above other elements */
+    
+}
+.navlog{
+    display: flex;
+    flex-direction: row;
+    gap:32px;
+    padding: 30px;
+    align-items: baseline;
+}
+.navi{
+    display: flex;
+    flex-direction: row;
+    gap:15px;
+    justify-content: left;
+}
+a{
+    text-decoration: none;
+}
+.logo{
+    width: 200px;
+    height: 45px;
+    justify-content: center;
+    padding: 20px;
+
+}
+.logodi{
+    display: flex;
+    justify-content: center;
+}
+.login2{
+    display: flex;
+    flex-direction: row;
+    gap:5px;
+    justify-content: right;
+    border: 1px solid #88707c;
+    padding: 10px;
+    background-color: rgba(239, 225, 227, 0.69);
+}
+.login2:hover{
+    transform: scale(1.05);
+    transition: 1s ;
+}
+.logologin{
+    width: 20px;
+    height: 20px;
+}
+.navi a:hover{
+        transform: translateY(-5px);
+        transition: 1s;
+}
+.navlog a h3:hover{
+    color: rgb(194, 147, 172);
+    transition: 1s;
+}
+
+/* Importing Google fonts - Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(#ECEFFE, #fefeff);
+}
+.card-wrapper {
+    max-width: 1500px;
+    margin: 0 60px 35px;
+    padding: 20px 10px;
+    overflow: hidden;
+}
+
+
+
+.card-list .card-item {
+    list-style: none;
+}
+
+.card-list .card-item .card-link {
+   user-select: none;
+    display:selectblock;
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+.card-list .card-link .card-image {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card-list .card-link .badge {
+    color: #f3b1f0;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin: 16px 0 18px;
+    background: #eef0f9;
+    width: fit-content;
+    border-radius: 50px;
+}
+
+
+.badge:hover {
+    background-color: rgb(241, 160, 203); /* Optional: Add hover effect */
+    transition: 0.3s ease-in-out;
+}
+.card-list .card-link .badge:hover {
+    background-color: rgb(222, 217, 220); /* Changes background on hover */
+    transition: 0.3s ease-in-out;
+}
+.card-list .card-link .card-title {
+    font-size:1.19rem;
+    color:rgb(112, 101, 101);
+    font: weight 3px;
+   }
+   .card-list .card-item {
+    list-style:none;
+   }
+   .card-list .card-item .card-link {
+    width: 400px;
+    display: block;
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    border: 2px solid transparent;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.2s ease;
+}
+
+.card-list .card-item .card-link:hover {
+    border-color: #efc4e6;
+}
+
+.card-list .card-link .card-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+}
+@media screen and (max-width: 768px) {
+    .card-wrapper {
+        margin: 0 10px 25px;
+    }
+
+    .card-wrapper .swiper-slide-button {
+        display: none;
+    }
+}
+
+
