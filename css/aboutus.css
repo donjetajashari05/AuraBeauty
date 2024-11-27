@@ -9,7 +9,12 @@ body {
     align-items: center;
     min-height: 100vh;
 }
-
+.fixed-element {
+    position: fixed;
+    top: 10px; /* Largësia nga maja */
+    right: 10px; /* Largësia nga e djathta */
+    z-index:10;
+  }
 /* Styling for the about-text section */
 .about-text {
     width: 80%;
@@ -20,7 +25,7 @@ body {
 .aboutElements {
     display: flex;
     gap: 20px;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     background-color: rgba(231, 221, 223, 0.8);
     border-radius: 20px;
@@ -29,19 +34,33 @@ body {
 }
 
 .aboutElements img {
+    
     width: 300px;
     height: 400px;
     border-radius: 100px;
-    object-fit: cover;
+  
+ 
+    
+}
+.fixed-photo {
+    position: fixed; /* E bën foton të mos lëvizë aspak */
+    top: 57%; /* Vendos foton në mes vertikalisht */
+    left: 12%; /* Largësia nga e majta e ekranit */
+    transform: translateY(-50%); /* Përdoret për qendrim vertikal preciz */
+    width: 150px; /* Gjerësia e fotos */
+    height: auto; /* Ruhet raporti i madhësisë së fotos */
+    border-radius: 50%; /* Fotoja bëhet e rrumbullakët */
+    z-index: 999; /* Siguron që fotoja të jetë mbi elementet e tjera */
+    object-fit: cover; /* Përshtat imazhin në kornizë */
 }
 
+
 .paratext {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    font-size: 1.1rem;
-    color: #333;
+    margin-left: 35%; /* Shtyn tekstin më majtas */
+    padding: 10px; /* Hapësirë brenda div-it për pamje më të pastër */
+    text-align: left; /* Siguron që teksti është i rreshtuar në të majtë */
+    line-height: 1.6; /* Përmirëson lexueshmërinë */
+    color: #333; /* Ngjyra e tekstit për kontrast më të mirë */
 }
 
 .paratext h1 {
@@ -88,6 +107,7 @@ p {
 }
 
 /* Content for tabs (initially hidden) */
+
 .about-us-tab-content {
     display: none;
     padding: 20px;
@@ -97,7 +117,7 @@ p {
     border-radius: 10px;
 }
 
-/* Show content for active tab */
+
 .about-us-tab-content.active {
     display: block;
 }

@@ -17,5 +17,8 @@ function showContent(tabId) {
     });
 
     var activeButton = document.querySelector(`[data-id="${tabId}"]`);
+   
     activeButton.classList.add('active'); // Shto klasën "active" në butonin e klikuar
+
 }
+
