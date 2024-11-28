@@ -1,124 +1,119 @@
-/* HEADERI */
+/* General Reset for Body and HTML */
 body, html {
-    margin: 0;  /* Hiq margjinat nga faqja */
-    padding: 0; /* Hiq hapësirën e mundshme përreth */
-    height: 100%; /* Sigurohu që lartësia e faqes të jetë 100% */
-}
-*{
-    margin: 0;
-    padding: 0;
-    color: rgb(60, 60, 60);
-}
-.headeri{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 100%;
-    position: relative;
-    height: 60px;
-    background-color: rgb(241, 199, 206);
-    align-items: center;
-    position: fixed; /* Keeps it at the top */
-        top: 0;
-        left: 0;
-        z-index: 1000; /* Ensures it stays above other elements */
-    
-}
-.navlog{
-    display: flex;
-    flex-direction: row;
-    gap:32px;
-    padding: 30px;
-    align-items: baseline;
-}
-.navi{
-    display: flex;
-    flex-direction: row;
-    gap:15px;
-    justify-content: left;
-}
-a{
-    text-decoration: none;
-}
-.logo{
-    width: 240px;
-    height: 85px;
-    justify-content: center;
-    padding: 20px;
-
-}
-.logodi{
-    display: flex;
-    justify-content: center;
-}
-.login2{
-    display: flex;
-    flex-direction: row;
-    gap:5px;
-    justify-content: right;
-    border: 1px solid #88707c;
-    padding: 10px;
-    background-color: rgba(239, 225, 227, 0.69);
-}
-.login2:hover{
-    transform: scale(1.05);
-    transition: 1s ;
-}
-.logologin{
-    width: 20px;
-    height: 20px;
-}
-.navi a:hover{
-        transform: translateY(-5px);
-        transition: 1s;
-}
-.navlog a h3:hover{
-    color: rgb(194, 147, 172);
-    transition: 1s;
+    margin: 0;  /* Remove all margins */
+    padding: 0; /* Remove all padding */
+    width: 100%; /* Full width of viewport */
+    overflow-x: hidden; /* Remove horizontal scroll */
+    height: 100%; /* Full height of viewport */
+    box-sizing: border-box; /* Ensure padding doesn't add to element width */
 }
 
-
-
+/* Universal Reset for All Elements */
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-
+    box-sizing: border-box; /* Include padding and border in width/height calculations */
+    color: rgb(60, 60, 60); /* Default text color */
 }
 
-body {
+/* Header Styling */
+.headeri {
     display: flex;
+    flex-direction: row;
+    justify-content: space-between;
     align-items: center;
-    justify-content: center;
-    min-height: 100vh;
-    background: linear-gradient(#ECEFFE, #fefeff);
+    width: 100%; /* Full width */
+    height: 60px;
+    background-color: rgb(241, 199, 206); /* Pink background */
+    position: relative; /* Sticks at the top */
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Ensures it's above other elements */
+    padding: 0 20px; /* Add padding for spacing */
 }
+
+.navlog {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    align-items: baseline;
+}
+
+.navi {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: left;
+}
+
+a {
+    text-decoration: none;
+    color: inherit; /* Inherits color from parent */
+}
+
+.logo {
+    width: 240px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.login2 {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    border: 1px solid #88707c;
+    padding: 10px;
+    background-color: rgba(239, 225, 227, 0.69);
+    transition: transform 0.3s ease;
+}
+
+.login2:hover {
+    transform: scale(1.05);
+}
+
+.navi a:hover, .navlog a h3:hover {
+    color: rgb(194, 147, 172); /* Highlight color on hover */
+    transform: translateY(-5px);
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Main Content Area */
 .card-wrapper {
-    max-width: 1500px;
-    margin: 0 60px 35px;
+    max-width: 1450px; /* Restrict width */
+    margin: 100px auto; /* Center content vertically and horizontally */
     padding: 20px 10px;
-    overflow: hidden;
+    overflow: hidden; /* Prevent horizontal scroll */
 }
 
-
-
+/* Card Styling */
 .card-list .card-item {
     list-style: none;
 }
 
 .card-list .card-item .card-link {
-   user-select: none;
-    display:selectblock;
+    display: block;
     background: #fff;
     padding: 18px;
     border-radius: 12px;
     text-decoration: none;
+    border: 2px solid transparent;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.2s ease;
+}
+
+.card-list .card-item .card-link:hover {
+    border-color: #efc4e6;
 }
 
 .card-list .card-link .card-image {
-    width: 100%;
-    object-fit: cover;
+    width: 100%; 
+    object-fit: cover; 
     border-radius: 10px;
+    height:300px;
+}
+.badge{
+    width: 200px;
+    text-align: center;
 }
 
 .card-list .card-link .badge {
@@ -128,74 +123,108 @@ body {
     font-weight: 500;
     margin: 16px 0 18px;
     background: rgb(188, 156, 161);
-    width: fit-content;
     border-radius: 50px;
-    transition: .3s;
+    transition: background-color 0.3s ease;
 }
 
-
-.badge:hover {
-    background-color: rgb(241, 160, 203); /* Optional: Add hover effect */
-    transition: 0.3s ease-in-out;
-
-}
 .card-list .card-link .badge:hover {
-    background-color: rgb(222, 217, 220); /* Changes background on hover */
-    transition: 0.3s ease-in-out;
-    color: black
+    background-color: rgb(241, 160, 203); 
 }
+
+
 .card-list .card-link .card-title {
-    font-size:1.19rem;
-    color:rgb(112, 101, 101);
-    font: weight 3px;
-   }
-   .card-list .card-item {
-    list-style:none;
-   }
-   .card-list .card-item .card-link {
-    width: 400px;
-    display: block;
-    background: #fff;
-    padding: 18px;
-    border-radius: 12px;
-    text-decoration: none;
-    border: 2px solid transparent;
-    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
-    transition: 0.2s ease;
+    font-size: 1.19rem;
+    color: rgb(112, 101, 101);
 }
 
-.card-list .card-item .card-link:hover {
-    border-color: #efc4e6;
-}
-
-.card-list .card-link .card-image {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    border-radius: 10px;
-}
-@media screen and (max-width: 768px) {
-    .card-wrapper {
-        margin: 0 10px 25px;
-    }
-
-    .card-wrapper .swiper-slide-button {
-        display: none;
-    }
-}
-.swiper-button-prev{
+.swiper-button-prev, .swiper-button-next {
     color: rgb(174, 130, 137);
-    
-}
-.swiper-button-next{
-    color:rgb(157, 108, 115);
-}
-.swiper-pagination-bullet {
-    background-color:rgb(231, 179, 187);
-    opacity: 1; 
 }
 
+.swiper-pagination-bullet {
+    background-color: rgb(231, 179, 187);
+    opacity: 1;
+}
 
 .swiper-pagination-bullet-active {
     background-color: rgb(139, 96, 103);
 }
+
+
+footer {
+    background-color:  rgb(241, 199, 206) ;
+    color: #333; 
+    padding: 40px 20px;
+    text-align: left; 
+    border-top: 1px solid #e2b4bd;
+    width: 100%; 
+    box-sizing: border-box; 
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-between;
+    gap: 20px; 
+    max-width: 1400px; 
+    margin: 0 auto; 
+    gap: 20px; 
+}
+
+.footer-about,
+.footer-links,
+.footer-contact {
+    flex: 1; 
+    min-width: 250px; 
+}
+
+.footer-about .footer-logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.footer-links ul,
+.footer-contact ul {
+    list-style: none;
+    padding: 0; 
+    margin: 0; 
+}
+
+.footer-links ul li,
+.footer-contact ul li {
+    margin-bottom: 8px; 
+}
+
+.footer-links ul li a {
+    text-decoration: none; 
+    color: #333; 
+    transition: color 0.3s ease; 
+}
+
+.footer-links ul li a:hover {
+    color: #c94a6a; 
+}
+
+.footer-contact ul li i {
+    margin-right: 8px; 
+    color: #c94a6a; 
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    padding-top: 10px;
+}
+.h3footer{
+    padding-bottom: 20px;
+}
+i{
+    margin-right: 3px;
+    color:#535151;
+}
+
+
+
