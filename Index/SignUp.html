@@ -106,22 +106,22 @@ document.addEventListener("DOMContentLoaded", function () {
             resetErrors(); // Fshi gabimet ekzistuese
 
             if (!username.match(usernameRegex)) {
-                showError("username", "Username duhet të fillojë me shkronjë të madhe.");
+                showError("username", "Username is not Valid!");
                 formIsValid = false;
             }
 
             if (!email.match(emailRegex)) {
-                showError("email", "Ju lutemi shkruani një email të vlefshëm.");
+                showError("email", "Email is not Valid!");
                 formIsValid = false;
             }
 
             if (!password.match(passwordRegex)) {
-                showError("password", "Fjalëkalimi duhet të ketë 7-15 karaktere dhe të fillojë me shkronjë.");
+                showError("password", "Password is not Valid!");
                 formIsValid = false;
             }
 
             if (password !== confirmPassword) {
-                showError("confirmpassword", "Fjalëkalimet nuk përputhen.");
+                showError("confirmpassword", "Password does not match!");
                 formIsValid = false;
             }
 
@@ -151,7 +151,7 @@ document.addEventListener("DOMContentLoaded", function () {
             return; // Mos dërgo formën nëse ka gabime
         }
 
-        alert("Forma u dërgua me sukses!");
+        alert("Form submitted successfully!");
     });
 });
 </script>

@@ -31,30 +31,34 @@
 
     <div class="bodey">
         <div class="container">
-            <form action="#">
+            <form id="form" action="#">
                 <fieldset>
 
                   <legend> <img class="avatar" src="../photos/undraw_Female_avatar_efig.png"></legend> 
                     <h2>Welcome</h2>
-                    <div class="input-div one focus">
+
+                   <div class="input-div one focus">
                         <div class="i">
-                            <i class="fas fa-user"> </i>
+                            <i class="fas fa-user"></i>
                         </div>
                         <div>
                             <h5>Username</h5>
-                            <input class="input" type="text">
+                            <input id="username" class="input" type="text">
+                            <div class="error" style="display: none; color: red;"></div>
                         </div>
                     </div>
 
                     <div class="input-div focus two">
                         <div class="i">
-                            <i class="fas fa-lock"> </i>
+                            <i class="fas fa-lock"></i>
                         </div>
                         <div>
                             <h5>Password</h5>
-                            <input class="input" type="password">
+                            <input id="password" class="input" type="password">
+                            <div class="error" style="display: none; color: red;"></div>
                         </div>
                     </div>
+
                     <a class="donthave" href="signup.html">Don't have an account? Sign Up</a>
                     <input type="submit" class="btn" value="Login">
                 </fieldset>
@@ -62,4 +66,63 @@
         </div>
     </div>
 </body>
+<script>
+        document.addEventListener("DOMContentLoaded", function () {
+    var loginForm = document.getElementById("form");
+
+    loginForm.addEventListener("submit", function (event) {
+        event.preventDefault(); // Ndalo dërgimin default të formës
+
+        // Funksion për validimin e formës
+        function validateForm() {
+            var username = document.getElementById("username").value.trim();
+            var password = document.getElementById("password").value.trim();
+
+            var usernameRegex = /^[A-Z][a-zA-Z]*$/; // Fillon me shkronjë të madhe
+            var passwordRegex = /^[A-Za-z]\w{7,14}$/; // Fjalëkalimi (7-15 karaktere)
+            var formIsValid = true;
+
+            resetErrors(); // Fshi gabimet ekzistuese
+
+            if (!username.match(usernameRegex)) {
+                showError("username", "Username is not Valid!");
+                formIsValid = false;
+            }
+
+
+            if (!password.match(passwordRegex)) {
+                showError("password", "Password is not Valid!");
+                formIsValid = false;
+            }
+
+            return formIsValid;
+        }
+
+        // Funksion për shfaqjen e gabimeve
+        function showError(fieldName, errorMessage) {
+            var errorElement = document.querySelector(`#${fieldName} + .error`);
+            if (errorElement) {
+                errorElement.style.display = "block";
+                errorElement.textContent = errorMessage;
+            }
+        }
+
+        // Funksion për fshirjen e gabimeve ekzistuese
+        function resetErrors() {
+            var errorElements = document.querySelectorAll(".error");
+            errorElements.forEach(function (element) {
+                element.style.display = "none";
+                element.textContent = "";
+            });
+        }
+
+        // Ekzekuto validimin
+        if (!validateForm()) {
+            return; // Mos dërgo formën nëse ka gabime
+        }
+
+        alert("Form submitted successfully!");
+    });
+});
+</script>
 </html>
