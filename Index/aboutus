@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <meta name="description" content="Learn about Camila Torres, founder of Aura, a leading makeup brand inspiring individuality and confidence.">
+    <link rel="stylesheet" href="../css/aboutus.css">
+     <!-- Lidhja me skedarin JavaScript -->
+</head>
+<body>
+    <div class="about-text">
+        <div class="aboutElements">
+            <img src="../photos/founder1.jpg" alt="Founder" class="fixed-photo">
+            <div class="paratext">
+                <h1>Camila Harris</h1>
+                <p>Camila Harris is the founder of Aura Beauty, a makeup brand focused on<br>
+                    empowering confidence and creativity through high-quality,inclusive products.<br>
+                    With a passion for self-expression,Camila created Aura Beauty to celebrate<br>
+                    individuality and break away from traditional beauty standards.Before
+                    launching Aura Beauty, Camila gained valuable experience in the beauty and
+                    fashion industries,leading her to develop a brand that prioritizes diversity and innovative formulas .<br>
+                   This is makeup made to feel good in, without hiding what makes you unique-<br>
+                    <span class="custom-font">Because Aura Beauty is not about being someone else, but being who you are.</span></p>
+
+                
+                <div class="about-us-contents">
+                    <div class="about-us-tab-wrapper">
+                        <button class="about-us-tab-links" data-id="face" onclick="showContent('face')">Face</button>
+                        <button class="about-us-tab-links" data-id="skin" onclick="showContent('skin')">Skin</button>
+                        <button class="about-us-tab-links" data-id="lips" onclick="showContent('lips')">Lips</button>
+                        <button class="about-us-tab-links" data-id="eyes" onclick="showContent('eyes')">Eyes</button>
+                    </div>
+
+                    <!-- Tab Content for Face -->
+                    <div class="about-us-tab-content" id="face">
+                        <p>Creating face makeup products is a complex but rewarding process that involves scientific
+                            formulation, creative input, and customer-driven design. Through careful research,
+                            inclusivity, and commitment to quality, we created a line of products that not only enhances
+                            natural beauty but also meets the diverse needs of our customers. Whether it’s a foundation
+                            for all-day wear or a powder that leaves a flawless finish, our face makeup line is designed
+                            to empower everyone to feel confident in their skin. </p>
+        
+                    </div>
+
+                    <!-- Tab Content for Skin -->
+                    <div class="about-us-tab-content" id="skin">
+                        <p>Creating face products for our cosmetic company has been a journey driven by passion, 
+                            creativity, and a dedication to quality. From concept to final product, every step was
+                             meticulously planned and executed to ensure that our customers receive only the best 
+                             skincare solutions. Today, we are proud to offer face products that not only meet but 
+                             exceed our customers’ expectations, helping them achieve healthier, more radiant skin.</p>
+        
+                    </div>
+
+                    <!-- Tab Content for Lips -->
+                    <div class="about-us-tab-content" id="lips">
+                        <p>Creating lip products is a multi-step process that involves careful planning, research,
+                            and execution. From formulating lipsticks that deliver rich color to developing glosses
+                            that shine without stickiness, every product is designed with the consumer in mind.
+                             The journey involves not just creating effective and beautiful products, but also ensuring
+                             that they cater to the diverse needs and desires of our customers. Today, our lip products
+                             continue to empower customers to express themselves, feel confident, and achieve the perfect pout.</p>
+        
+                    </div>
+
+                    <!-- Tab Content for Eyes -->
+                    <div class="about-us-tab-content" id="eyes">
+                        <p>Creating eye products is a delicate and intricate process that blends science with artistry. From formulating
+                            mascaras that provide volume and length to developing creamy eyeliners and high-impact eyeshadows, each product in<br>
+                             our eye makeup line was designed with performance, comfort, and innovation in mind. Today, we’re proud to offer a<br> 
+                             diverse range of eye products that empower individuals to create bold, expressive, and long-lasting eye looks. </p>
+        
+                    </div>
+                </div>
+            </div>  
+        </div>
+    </div>
+    <script src="../css/javascript/aboutus.js"></script>
+</body>
+</html>
+
+///////////////////////////////
+/* General styles for the body and layout */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.fixed-element {
+    position: fixed;
+    top: 10px; /* Largësia nga maja */
+    right: 10px; /* Largësia nga e djathta */
+    z-index:10;
+  }
+/* Styling for the about-text section */
+.about-text {
+    width: 80%;
+    margin-top: 70px;
+}
+
+/* Styling for the aboutElements container */
+.aboutElements {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(231, 221, 223, 0.8);
+    border-radius: 20px;
+    padding: 40px;
+    border: 1px solid rgba(0, 0, 0, 0.212);
+}
+
+.aboutElements img {
+    
+    width: 300px;
+    height: 400px;
+    border-radius: 100px;
+  
+ 
+    
+}
+.fixed-photo {
+    position: fixed; /* E bën foton të mos lëvizë aspak */
+    top: 57%; /* Vendos foton në mes vertikalisht */
+    left: 12%; /* Largësia nga e majta e ekranit */
+    transform: translateY(-50%); /* Përdoret për qendrim vertikal preciz */
+    width: 150px; /* Gjerësia e fotos */
+    height: auto; /* Ruhet raporti i madhësisë së fotos */
+    border-radius: 50%; /* Fotoja bëhet e rrumbullakët */
+    z-index: 999; /* Siguron që fotoja të jetë mbi elementet e tjera */
+    object-fit: cover; /* Përshtat imazhin në kornizë */
+}
+
+
+.paratext {
+    margin-left: 35%; /* Shtyn tekstin më majtas */
+    padding: 10px; /* Hapësirë brenda div-it për pamje më të pastër */
+    text-align: left; /* Siguron që teksti është i rreshtuar në të majtë */
+    line-height: 1.6; /* Përmirëson lexueshmërinë */
+    color: #333; /* Ngjyra e tekstit për kontrast më të mirë */
+}
+
+.paratext h1 {
+    color: rgb(241, 199, 206);
+}
+
+p {
+    line-height: 1.6;
+}
+
+.custom-font {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #c94a6a;
+}
+
+/* Tab wrapper (horizontal container for buttons) */
+.about-us-tab-wrapper {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+/* Style for each tab button */
+.about-us-tab-links {
+    flex: 1;
+    padding: 15px;
+    background-color: #efefef;
+    color: #040404;
+    border: 1px solid rgb(241, 199, 206);
+    text-align: center;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border-radius: 5px;
+}
+
+/* Active tab style */
+.about-us-tab-links.active {
+    background-color: #c94a6a;
+    color: white;
+    border-bottom: 3px solid #c94a6a;
+}
+
+/* Content for tabs (initially hidden) */
+
+.about-us-tab-content {
+    display: none;
+    padding: 20px;
+    background-color: rgb(241, 199, 206);
+    border: 1px solid rgb(241, 199, 206);
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+
+.about-us-tab-content.active {
+    display: block;
+}
+
+* Hover efekt dhe stil për butonat aktivë */
+.about-us-tab-links:hover {
+    background-color: #f8f1f4;
+    color: #333;
+}
+
+.about-us-tab-links.active {
+    background-color: #c94a6a;
+    color: #fff;
+    border-bottom: 3px solid #c94a6a;
+}
