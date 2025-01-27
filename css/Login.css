@@ -160,3 +160,11 @@ a:hover{
     background-position: right;
 }
 
+.error {
+    display: none;
+    color: red;
+    font-size: 0.9rem;
+}
+.error.active {
+    display: block;
+}

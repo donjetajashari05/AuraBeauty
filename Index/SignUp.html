@@ -31,7 +31,7 @@
     <div class="bodey">
         <div class="container">
             
-            <form id="form" action="#">
+            <form id="form" action="UserRequestHandler.php"  method="POST">
                 <fieldset>
                     <legend>Sign Up</legend>
                     <div class="input-div one focus">
@@ -39,8 +39,8 @@
                             <i class="fas fa-user"></i>
                         </div>
                         <div>
-                            <h5>Username</h5>
-                            <input id="username" class="input" type="text">
+                            <label for="username">Username</label>
+                            <input id="username" name="username" class="input" type="text" required>
                             <div class="error" style="display: none; color: red;"></div>
                         </div>
                     </div>
@@ -50,8 +50,8 @@
                             <i class="fas fa-user"></i>
                         </div>
                         <div>
-                            <h5>Email</h5>
-                            <input id="email" class="input" type="text">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" class="input" type="email" required>
                             <div class="error" style="display: none; color: red;"></div>
                         </div>
                     </div>
@@ -61,22 +61,13 @@
                             <i class="fas fa-lock"></i>
                         </div>
                         <div>
-                            <h5>Password</h5>
-                            <input id="password" class="input" type="password">
+                            <label for="password">Password</label>
+                            <input id="password" name="password" class="input" type="password" required>
                             <div class="error" style="display: none; color: red;"></div>
                         </div>
                     </div>
 
-                    <div class="input-div focus two">
-                        <div class="i">
-                            <i class="fas fa-lock"></i>
-                        </div>
-                        <div>
-                            <h5>Confirm Password</h5>
-                            <input id="confirmpassword" class="input" type="password">
-                            <div class="error" style="display: none; color: red;"></div>
-                        </div>
-                    </div>
+                   
 
                     <a href="Login.html">Already have an account? Log in</a>
                     <input type="submit" class="btn" value="Sign Up">
@@ -96,7 +87,6 @@ document.addEventListener("DOMContentLoaded", function () {
             var username = document.getElementById("username").value.trim();
             var email = document.getElementById("email").value.trim();
             var password = document.getElementById("password").value.trim();
-            var confirmPassword = document.getElementById("confirmpassword").value.trim();
 
             var usernameRegex = /^[A-Z][a-zA-Z]*$/; // Fillon me shkronjë të madhe
             var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; // Validimi i email-it
@@ -120,10 +110,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 formIsValid = false;
             }
 
-            if (password !== confirmPassword) {
-                showError("confirmpassword", "Password does not match!");
-                formIsValid = false;
-            }
+
 
             return formIsValid;
         }
