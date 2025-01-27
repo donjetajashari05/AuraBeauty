@@ -116,6 +116,7 @@ a {
     text-align: center;
 }
 
+
 .card-list .card-link .badge {
     color: white;
     padding: 8px 16px;
@@ -149,6 +150,7 @@ a {
 .swiper-pagination-bullet-active {
     background-color: rgb(139, 96, 103);
 }
+
 
 
 footer {
@@ -225,6 +227,7 @@ i{
     margin-right: 3px;
     color:#535151;
 }
+
 
 
 

@@ -1,0 +1,227 @@
+/* General Reset */
+body, html {
+    margin: 0;  /* Remove margins from page */
+    padding: 0; /* Remove potential padding around */
+    height: 100%; /* Ensure the page height is 100% */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    color: rgb(60, 60, 60);
+}
+
+/* HEADER STYLES */
+.headeri {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+    height: 60px;
+    background-color: rgb(241, 199, 206);
+    align-items: center;
+    box-shadow: 0 10px 4px rgba(0, 0, 0, 0.049);
+}
+
+.navlog {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    padding: 30px;
+    align-items: baseline;
+}
+
+.navi {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: left;
+}
+
+a {
+    text-decoration: none;
+}
+
+.logo {
+    width: 200px;
+    height: 45px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.logodi {
+    display: flex;
+    justify-content: center;
+}
+
+.login2 {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    justify-content: right;
+    border: 1px solid #88707c;
+    padding: 10px;
+    transition: all 1s ease;
+    background-color: rgba(239, 225, 227, 0.69);
+}
+
+.login2:hover {
+    transform: scale(1.05);
+    transition: 1s;
+}
+
+.logologin {
+    width: 20px;
+    height: 20px;
+}
+
+.navi a:hover {
+    transform: translateY(-5px);
+    transition: 1s;
+}
+
+.navlog a h3:hover {
+    color: rgb(194, 147, 172);
+    transition: 1s;
+}
+
+/* CARDS STYLES */
+.cardss {
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.allcards h1 {
+    padding: 20px;
+    margin: 30px 20px;
+}
+
+.card {
+    transition: all 1s ease;
+    width: 300px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.5em;
+    margin: 0;
+    color: #333;
+}
+
+.card-description {
+    font-size: 1em;
+    color: #777;
+    margin: 10px 0 20px;
+}
+
+.card-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1em;
+    color: #fff;
+    background-color: rgb(241, 199, 206);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 1s;
+}
+
+.card-button:hover {
+    background-color: rgb(171, 142, 147);
+}
+
+/* PRODUCTS GRID STYLES */
+.products-grid {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.product {
+    text-align: center;
+    width: 200px;
+}
+
+.product img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+}
+
+/* BOXES */
+.boxx {
+    margin-top: 40px;
+    background-color: rgb(255, 243, 243);
+}
+
+.boxelements {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.paratext {
+    margin-left: 20px;
+    text-align: left;
+}
+
+.paratext h2 {
+    color: rgb(99, 43, 43);
+}
+
+.paratext p {
+    color: rgb(94, 61, 61);
+}
+
+/* SHADE RANGE */
+.shaderange {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.shadefotot {
+    display: flex;
+    justify-content: center;
+}
+
+.fototvogla {
+    width: 150px;
+    height: auto;
+    margin: 5px;
+}
+
+.fototmadhe {
+    width: 300px;
+    height: auto;
+}
+
+.rangecon {
+    margin-top: 20px;
+}
+
+/* Add additional hover effects and responsivity adjustments as needed. */
+
+
+
