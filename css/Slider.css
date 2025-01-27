@@ -6,10 +6,6 @@ body, html {
     overflow-x: hidden; /* Remove horizontal scroll */
     height: 100%; /* Full height of viewport */
     box-sizing: border-box; /* Ensure padding doesn't add to element width */
-<<<<<<< HEAD
-    font-family: Arial, sans-serif; /* Default font */
-=======
->>>>>>> 0e4a59c183690d3297de9624d3021f6b6f2bbf1a
 }
 
 /* Universal Reset for All Elements */
@@ -29,11 +25,7 @@ body, html {
     width: 100%; /* Full width */
     height: 60px;
     background-color: rgb(241, 199, 206); /* Pink background */
-<<<<<<< HEAD
-    position: fixed; /* Sticks at the top */
-=======
     position: relative; /* Sticks at the top */
->>>>>>> 0e4a59c183690d3297de9624d3021f6b6f2bbf1a
     top: 0;
     left: 0;
     z-index: 1000; /* Ensures it's above other elements */
@@ -87,13 +79,8 @@ a {
 
 /* Main Content Area */
 .card-wrapper {
-<<<<<<< HEAD
-    max-width: 1200px; /* Restrict width */
-    margin: 80px auto; /* Center content vertically and horizontally */
-=======
     max-width: 1450px; /* Restrict width */
     margin: 100px auto; /* Center content vertically and horizontally */
->>>>>>> 0e4a59c183690d3297de9624d3021f6b6f2bbf1a
     padding: 20px 10px;
     overflow: hidden; /* Prevent horizontal scroll */
 }
@@ -119,12 +106,6 @@ a {
 }
 
 .card-list .card-link .card-image {
-<<<<<<< HEAD
-    width: 100%; /* Fit within container */
-    object-fit: cover; /* Maintain aspect ratio */
-    border-radius: 10px;
-    height:300px;
-=======
     width: 100%; 
     object-fit: cover; 
     border-radius: 10px;
@@ -133,7 +114,6 @@ a {
 .badge{
     width: 200px;
     text-align: center;
->>>>>>> 0e4a59c183690d3297de9624d3021f6b6f2bbf1a
 }
 
 .card-list .card-link .badge {
@@ -148,25 +128,15 @@ a {
 }
 
 .card-list .card-link .badge:hover {
-<<<<<<< HEAD
-    background-color: rgb(241, 160, 203); /* Optional hover effect */
-}
-
-=======
     background-color: rgb(241, 160, 203); 
 }
 
 
->>>>>>> 0e4a59c183690d3297de9624d3021f6b6f2bbf1a
 .card-list .card-link .card-title {
     font-size: 1.19rem;
     color: rgb(112, 101, 101);
 }
 
-<<<<<<< HEAD
-/* Swiper Navigation */
-=======
->>>>>>> 0e4a59c183690d3297de9624d3021f6b6f2bbf1a
 .swiper-button-prev, .swiper-button-next {
     color: rgb(174, 130, 137);
 }
@@ -180,84 +150,6 @@ a {
     background-color: rgb(139, 96, 103);
 }
 
-<<<<<<< HEAD
-/* Footer Styling */
-footer {
-    background-color: #f7d2d9; /* Pink background */
-    color: #333; /* Dark text color */
-    padding: 30px 20px; /* Add spacing */
-    text-align: center; /* Center text */
-    border-top: 1px solid #e2b4bd; /* Optional border */
-    width: 100%; /* Full width */
-    box-sizing: border-box;
-    margin: 0; /* Remove margins */
-}
-
-/* Footer Layout */
-.footer-container {
-    display: flex;
-    flex-wrap: wrap; /* Wrap items on small screens */
-    justify-content: space-between;
-    align-items: flex-start;
-    max-width: 1200px;
-    margin: 0 auto;
-    gap: 20px;
-}
-
-/* Footer Sections */
-.footer-about, .footer-links, .footer-contact {
-    flex: 1;
-    min-width: 200px; /* Minimum section width */
-}
-
-.footer-about .footer-logo {
-    width: 100px;
-    margin-bottom: 10px;
-}
-
-.footer-links ul, .footer-contact ul {
-    list-style: none; /* Remove bullets */
-    padding: 0;
-}
-
-.footer-links ul li, .footer-contact ul li {
-    margin-bottom: 10px; /* Add spacing */
-}
-
-.footer-links ul li a {
-    text-decoration: none;
-    color: #333;
-    transition: color 0.3s ease;
-}
-
-.footer-links ul li a:hover {
-    color: #c94a6a; /* Hover color change */
-}
-
-/* Footer Bottom Section */
-.footer-bottom {
-    text-align: center;
-    margin-top: 20px;
-    font-size: 12px;
-    color: #666;
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-    .headeri, footer {
-        padding: 0 10px; /* Reduce padding for smaller screens */
-    }
-
-    .footer-container {
-        flex-direction: column; /* Stack sections vertically */
-        text-align: center;
-    }
-
-    .footer-about, .footer-links, .footer-contact {
-        margin-bottom: 20px;
-    }
-}
-=======
 
 footer {
     background-color:  rgb(241, 199, 206) ;
@@ -336,4 +228,3 @@ i{
 
 
 
->>>>>>> 0e4a59c183690d3297de9624d3021f6b6f2bbf1a

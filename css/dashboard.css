@@ -1,0 +1,69 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+    background-color: #ffe6ea;
+    border: 1px solid #d4b2b5;
+}
+
+table thead tr {
+    background-color: #f4c2c2;
+    color: #6a0c0c;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border: 1px solid #d4b2b5;
+}
+
+table tbody tr {
+    border-bottom: 1px solid #d4b2b5;
+    transition: background-color 0.3s ease;
+}
+
+table tbody tr:nth-of-type(even) {
+    background-color: #fbeaea;
+}
+
+table tbody tr:hover {
+    background-color: #f4d3d5;
+}
+
+a {
+    color: #6a0c0c;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #a83245;
+}
+
+h1 {
+    text-align: center;
+    color: #6a0c0c;
+    font-family: 'Arial', sans-serif;
+    margin-top: 20px;
+}
+
+a[href="add_user.php"] {
+    display: inline-block;
+    margin: 20px 0;
+    padding: 10px 20px;
+    background-color: #f4c2c2;
+    color: #6a0c0c;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+a[href="add_user.php"]:hover {
+    background-color: #e4a9aa;
+}

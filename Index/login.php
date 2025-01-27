@@ -1,15 +1,41 @@
+<?php
+require_once "../tools/db.php";
+require_once "../classes/User.php";
+require_once "../classes/SessionManager.php";
+
+SessionManager::startSession();
+
+$database = new Database('localhost', 'root', '', 'aurabeauty1');
+$dbConnection = $database->getConnection();
+$user = new User($dbConnection);
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $username = htmlspecialchars(trim($_POST['username']));
+    $password = $_POST['password'];
+
+    if ($user->login($username, $password)) {
+        exit(); // Ridrejtimi ndodh brenda funksionit login
+    } else {
+        echo "Invalid username or password.";
+    }
+}
+?>
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign Up</title>
-    <link rel="stylesheet" href="../css/SignUp.css">
+    <title>Log In</title>
+    <link rel="stylesheet" href="../css/HomePage.css">
+    <link rel="stylesheet" href="../css/LogIn.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
 </head>
 <body>
     <!--HEADER-->
-    <div>
+    <div >
         <div class="headeri">
             <div class="logodi">
                 <img class="logo" src="../photos/logo-aura.png" alt="logo">
@@ -30,28 +56,21 @@
 
     <div class="bodey">
         <div class="container">
-            
-            <form id="form" action="UserRequestHandler.php"  method="POST">
+            <form id="form" action="login.php" method="post">
                 <fieldset>
-                    <legend>Sign Up</legend>
-                    <div class="input-div one focus">
-                        <div class="i">
-                            <i class="fas fa-user"></i>
-                        </div>
-                        <div>
-                            <label for="username">Username</label>
-                            <input id="username" name="username" class="input" type="text" required>
-                            <div class="error" style="display: none; color: red;"></div>
-                        </div>
-                    </div>
 
-                    <div class="input-div one focus">
+                  <legend> <img class="avatar" src="../photos/undraw_Female_avatar_efig.png"></legend> 
+                    <h2>Welcome</h2>
+
+                    
+
+                   <div class="input-div one focus">
                         <div class="i">
                             <i class="fas fa-user"></i>
                         </div>
                         <div>
-                            <label for="email">Email</label>
-                            <input id="email" name="email" class="input" type="email" required>
+                            <label>Username</label>
+                            <input id="username" class="input" type="text" name="username">
                             <div class="error" style="display: none; color: red;"></div>
                         </div>
                     </div>
@@ -61,77 +80,53 @@
                             <i class="fas fa-lock"></i>
                         </div>
                         <div>
-                            <label for="password">Password</label>
-                            <input id="password" name="password" class="input" type="password" required>
+                            <label>Password</label>
+                            <input id="password" class="input" type="password" name="password">
                             <div class="error" style="display: none; color: red;"></div>
                         </div>
                     </div>
 
-                   
-
-<<<<<<< HEAD
-                <div class="input-div focus two">
-                    <div class="i">
-                        <i class="fas fa-lock"></i>
-                    </div>
-                    <div>
-                        <h5>Confirm Password</h5>
-                        <input id="confirmpassword" class="input" type="password">
-                        <div class="error" style="display: none; color: rgb(198, 97, 97);"></div>
-                    </div>
-                </div>
-
-                <a href="Login.html">Already have an account? Log in</a>
-                <input type="submit" class="btn" value="Sign Up">
-=======
-                    <a href="Login.html">Already have an account? Log in</a>
-                    <input type="submit" class="btn" value="Sign Up">
+                    <a class="donthave" href="signup.html">Don't have an account? Sign Up</a>
+                    <input type="submit" class="btn" value="Login" name="login">
                 </fieldset>
->>>>>>> 0e4a59c183690d3297de9624d3021f6b6f2bbf1a
             </form>
         </div>
     </div>
-    <script>
-document.addEventListener("DOMContentLoaded", function () {
+</body>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
     var loginForm = document.getElementById("form");
 
     loginForm.addEventListener("submit", function (event) {
-        event.preventDefault(); // Ndalo dërgimin default të formës
+        event.preventDefault(); // Prevent default form submission
 
-        // Funksion për validimin e formës
+        // Function to validate the form
         function validateForm() {
             var username = document.getElementById("username").value.trim();
-            var email = document.getElementById("email").value.trim();
             var password = document.getElementById("password").value.trim();
 
-            var usernameRegex = /^[A-Z][a-zA-Z]*$/; // Fillon me shkronjë të madhe
-            var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; // Validimi i email-it
-            var passwordRegex = /^[A-Za-z]\w{7,14}$/; // Fjalëkalimi (7-15 karaktere)
+            var usernameRegex = /^[A-Za-z0-9]{3,}$/; // At least 3 characters, letters and numbers
+            var passwordRegex = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d@$!%*?&]{8,15}$/; // At least one letter, one number, 8-15 characters
             var formIsValid = true;
 
-            resetErrors(); // Fshi gabimet ekzistuese
+            resetErrors(); // Clear existing errors
 
             if (!username.match(usernameRegex)) {
-                showError("username", "Username is not Valid!");
+                showError("username", "Username must be at least 3 characters long and can include letters and numbers.");
                 formIsValid = false;
             }
 
-            if (!email.match(emailRegex)) {
-                showError("email", "Email is not Valid!");
-                formIsValid = false;
-            }
 
             if (!password.match(passwordRegex)) {
-                showError("password", "Password is not Valid!");
+                showError("password", "Password must be 8-15 characters long and include at least one letter and one number.");
                 formIsValid = false;
             }
-
 
 
             return formIsValid;
         }
 
-        // Funksion për shfaqjen e gabimeve
+        // Function to show errors
         function showError(fieldName, errorMessage) {
             var errorElement = document.querySelector(`#${fieldName} + .error`);
             if (errorElement) {
@@ -140,7 +135,7 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         }
 
-        // Funksion për fshirjen e gabimeve ekzistuese
+        // Function to reset existing errors
         function resetErrors() {
             var errorElements = document.querySelectorAll(".error");
             errorElements.forEach(function (element) {
@@ -149,14 +144,14 @@ document.addEventListener("DOMContentLoaded", function () {
             });
         }
 
-        // Ekzekuto validimin
+        // Execute validation
         if (!validateForm()) {
-            return; // Mos dërgo formën nëse ka gabime
+            return; // Do not submit the form if there are errors
         }
 
         alert("Form submitted successfully!");
+        loginForm.submit(); // Submit the form if valid
     });
 });
 </script>
-</body>
 </html>

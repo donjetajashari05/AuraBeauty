@@ -4,6 +4,7 @@
 
 ?>
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -48,6 +49,7 @@
 
     <!--CARDS-->
     <div class="allcards">
+        
         <h1>Our Best Selling Makeup Products </h1>
         <div class="cardss">
             <div class="card">
@@ -55,10 +57,11 @@
                 <div class="card-content">
                     <h2 class="card-title">Mini Blush & Luminize Trio</h2>
                     <p class="card-description">TA weightless, long-lasting liquid blush that blends and builds beautifully for a soft, healthy flush. Available in both matte and dewy finishes.</p>
+                    <p> Price : $30.0</p>
                     <a href="#" class="card-button">Learn More</a>
                 </div>
             </div>
-    
+            <form>
             <div class="card">
                 <img src="../photos/mostwanted2.png" alt="Card Image">
                 <div class="card-content">
@@ -67,6 +70,7 @@
                     <a href="#" class="card-button">Learn More</a>
                 </div>
             </div>
+            </form>
     
             <div class="card">
                 <img src="../photos/mostwanted3.png" alt="Card Image">
