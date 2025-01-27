@@ -9,15 +9,17 @@ body, html {
     color: rgb(60, 60, 60);
 }
 .headeri{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 100%;
-    position: relative;
+    position: relative; 
+    top: 0;
+    left: 0;
+    width: 100%; 
+    z-index: 1000;
     height: 60px;
     background-color: rgb(241, 199, 206);
+    display: flex;
     align-items: center;
-    box-shadow: 0 10px 4px rgba(0, 0, 0, 0.049);
+    justify-content: space-between;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
 
 }
 .navlog{
@@ -53,6 +55,7 @@ a{
     gap:5px;
     justify-content: right;
     border: 1px solid #88707c;
+    border-radius: 15px;
     padding: 10px;
     transition: all 1s ease;
     background-color: rgba(239, 225, 227, 0.69);
@@ -102,6 +105,7 @@ a{
 }
 .btn{
     padding: 10px 40px;
+    border-radius: 30px;
     background: rgb(241, 199, 206);
     font-weight: 400;
     margin-top: 100px;
