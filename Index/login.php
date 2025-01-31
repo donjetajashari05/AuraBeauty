@@ -5,6 +5,7 @@ require_once "../classes/SessionManager.php";
 
 SessionManager::startSession();
 
+
 $database = new Database('localhost', 'root', '', 'aurabeauty1');
 $dbConnection = $database->getConnection();
 $user = new User($dbConnection);
@@ -42,13 +43,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
             <div class="navlog">
                 <div class="navi">
-                    <a href="HomePage.html"><h3>Home</h3></a>
-                    <a href="AboutUs.html"><h3>About Us</h3></a>
+                    <a href="homepage.php"><h3>Home</h3></a>
+                    <a href="aboutus.html"><h3>About Us</h3></a>
                     <a href="Slider.html"><h3>Products</h3></a>
+                    <a href="../cart.php"><i class="fa-solid fa-cart-shopping" style="color: #0e0e1b;"></i>
+                    </a>
                 </div>
                 <div class="login2">
                     <img class="logologin" src="../photos/png-transparent-computer-icons-user-login-gender-miscellaneous-desktop-wallpaper-account-thumbnail-removebg-preview.png" alt="log in">
-                    <a href="Login.html"><h3>Log in</h3></a>
+                    <a href="login.php"><h3>Log in</h3></a>
                 </div>
             </div>
         </div>
@@ -86,7 +89,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         </div>
                     </div>
 
-                    <a class="donthave" href="signup.html">Don't have an account? Sign Up</a>
+                    <a class="donthave" href="signup.php">Don't have an account? Sign Up</a>
                     <input type="submit" class="btn" value="Login" name="login">
                 </fieldset>
             </form>

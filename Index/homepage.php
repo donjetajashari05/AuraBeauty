@@ -1,6 +1,6 @@
 <?php 
-
-    session_start();
+    require_once "../classes/SessionManager.php";
+    SessionManager::startSession();
 
 ?>
 
@@ -26,13 +26,14 @@
             </div>
             <div class="navlog">
                 <div class="navi">
-                    <a href="HomePage.html"><h3>Home</h3></a>
-                    <a href="AboutUs.html"><h3>About Us</h3></a>
+                    <a href="homepage.php"><h3>Home</h3></a>
+                    <a href="aboutus.html"><h3>About Us</h3></a>
                     <a href="Slider.html"><h3>Products</h3></a>
+                    <a href="../cart.php"><i class="fa-solid fa-cart-shopping" style="color: #0e0e1b;"></i>
                 </div>
                 <div class="login2">
                     <img class="logologin" src="../photos/png-transparent-computer-icons-user-login-gender-miscellaneous-desktop-wallpaper-account-thumbnail-removebg-preview.png" alt="log in">
-                    <a href="Login.html"><h3>Log in</h3></a>
+                    <a href="login.php"><h3>Log in</h3></a>
                 </div>
             </div>
         </div>
@@ -57,8 +58,7 @@
                 <div class="card-content">
                     <h2 class="card-title">Mini Blush & Luminize Trio</h2>
                     <p class="card-description">TA weightless, long-lasting liquid blush that blends and builds beautifully for a soft, healthy flush. Available in both matte and dewy finishes.</p>
-                    <p> Price : $30.0</p>
-                    <a href="#" class="card-button">Learn More</a>
+                    <a href="Face.php" class="card-button">Learn More</a>
                 </div>
             </div>
             <form>
@@ -67,7 +67,7 @@
                 <div class="card-content">
                     <h2 class="card-title">Selena’s Essential Eye Duo</h2>
                     <p class="card-description">A classic smokey eye, featuring a full-size All of the Above Weightless Eyeshadow Stick , and a mini Perfect Strokes Volumizing Mascara.</p>
-                    <a href="#" class="card-button">Learn More</a>
+                    <a href="Eyeshadow.php" class="card-button">Learn More</a>
                 </div>
             </div>
             </form>
@@ -77,7 +77,7 @@
                 <div class="card-content">
                     <h2 class="card-title">Find Comfort Mini Lotion</h2>
                     <p class="card-description">A gift-worthy set of body care essentials, featuring a mini lightweight body lotion and a new,  travel fragrance spray, uplifting Find Comfort scent.</p>
-                    <a href="#" class="card-button">Learn More</a>
+                    <a href="Skin.php" class="card-button">Learn More</a>
                 </div>
             </div>
     </div>
@@ -130,8 +130,8 @@
                 <div class="footer-links">
                     <h3 class="h3footer">Quick Links</h3>
                     <ul>
-                        <li><a href="HomePage.html">Home</a></li>
-                        <li><a href="AboutUs.html">About Us</a></li>
+                        <li><a href="homepage.php">Home</a></li>
+                        <li><a href="aboutus.html">About Us</a></li>
                         <li><a href="Slider.html">Products</a></li>
                     </ul>
                 </div>
